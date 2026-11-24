@@ -88,8 +88,61 @@ main{
     display: flex;
     max-width: 64rem;
    padding: var(--space-xl) var(--space-m);
+   background-color:var(--oppervlak);
+   margin: 0 auto;
+   gap: var(--space-l);
+   
 }
-
+.tekst{
+    min-width: 18rem;
+}
+.praktisch{
+     min-width: 18rem;
+     min-height: 18rem;
+     border: solid 1px var(--accent);
+     padding: var(--space-m);
+     padding-bottom: var(--space-xl);
+     background-image: url(../afbeeldingen/kompas.png);
+    background-position: right 1rem bottom 1rem;
+     background-size: 8rem;
+     background-repeat: no-repeat;
+}
+.praktisch ul{
+    padding: 0 var(--space-m);
+}
+.praktisch ul li{
+    padding: 0 0 var(--space-s)0 ;
+}
+h2{
+   font-size: var(--text-xl); 
+   color: var(--accent);
+   margin-bottom: var(--space-s);
+}
+main p{
+    max-width: 65ch;
+    margin-bottom: var(--space-m);
+}
+footer{
+   border-top: solid 1px var(--accent);
+    background-image: url(../afbeeldingen/golfjes.png);
+    background-repeat: repeat;
+    padding: var(--space-xl) 0 var(--space-xl) 0 ;
+    text-align: center;
+    color: var(--gedempt);
+    font-size: var(--text-s);
+}
+footer p{
+    display:inline-block ;
+    background-color: var(--oppervlak);
+    padding: var(--space-s) var(--space-m);
+}
+@media (max-height:400px )
+{
+    
+main{
+    display: block;
+}
+}
 
 /* === the hero: photo as background, text on a dark panel (7.10, F7.10) === */
 
