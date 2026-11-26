@@ -2,13 +2,52 @@
 
 /* === tokens: colours, one duration and one curve (8.1) === */
 :root {
+    --papier: hsl(47 20% 92%);
+    --geel: hsl(50 88% 61%);
+    --oranje: hsl(27 67% 48%);
+    --rood: hsl(8 72% 35%);
+    --bordeaux: hsl(2 80% 25%);
 
+    --duur: 8s;
+    --curve: ease-in-out;
 }
 
 /* === the stage fills the window === */
+.piste{
+    background-color: var(--papier);
+    height: 100svh;
+}
 
 /* === the box and its animation (8.4) === */
-
+.blok{
+    background-color: var(--geel);
+    height: 50svh;
+    width: 50vw;
+    animation-name: rondje;
+    animation-duration: var(--duur);
+    animation-timing-function: var(--curve);
+    animation-iteration-count: infinite;
+}
 /* === keyframes: four stops, a place and a colour each === */
-
-/* === reduced motion (8.5) === */
+@keyframes rondje {
+    0%{
+        background-color: var(--geel);
+        transform: translate(0, 0);
+    }
+    25%{
+        background-color: var(--oranje);
+        transform: translate(50vw, 0);
+    }
+    50%{
+        background-color: var(--rood);
+        transform: translate(50vw, 50svh);
+    }
+    75%{
+        background-color: var(--bordeaux);
+        transform: translate(0, 50svh);
+    }
+    100%{
+        background-color: var(--geel);
+        transform: translate(0, 0);
+    }
+}
