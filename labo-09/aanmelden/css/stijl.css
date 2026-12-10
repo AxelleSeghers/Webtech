@@ -1,14 +1,49 @@
 /* stijl.css - labo 9, aanmelden (reset.css and fonts.css are linked before this file) */
-
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  src: url("../fonts/atkinson-hyperlegible-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
 /* === tokens: colours, the font, sizes, one duration and one curve; accent-color for the checkbox (9.7) === */
 :root {
-
+--gradient:hsl(230% 20% 93%);
+--paneel: hsl(230 35% 24%);
+--bovenaan: hsl(230 35% 14%);
+--inkt: hsl(230 30% 93%);
+--gedempt: hsl(230 15% 72%);
+--accent: hsl(225 90% 72%);
+--licht-accent: hsl(225 90% 82%);
+--veld: hsl(230 25% 30%);
+--lijn: hsl(230 20% 48%);
+--fout: hsl(15 95% 72%);
+--lettertype: "Atkinson Hyperlegible", sans-serif;
+--hoeken: 0.5rem;
+--duur: 200ms;
+--curve: ease-out;
 }
 
 /* === base: the phone. The panel fills the window (6.3), with a subtle gradient (8.7) === */
 
-/* === one focus ring for everything that can take focus (9.7) === */
 
+@media screen and (max-width: 25rem) {
+  .paneel{
+    min-height: 100svh;
+    padding: 2rem;
+    background-image: repeating-linear-gradient(var(--paneel), var(--bovenaan));
+    color: var(--inkt);
+  }   
+}
+/* === one focus ring for everything that can take focus (9.7) === */
+input[type="checkbox"] {
+  accent-color: var(--accent);
+}
+
+/* Focusring voor interactieve elementen */
+:focus-visible {
+  outline: 0.2rem solid var(--accent);
+  outline-offset: 0.2rem;
+}
 /* === the tabs === */
 
 /* === the form: fields, labels, the checkbox === */
@@ -21,7 +56,9 @@
 @media (hover: hover) {
 
 }
-
+@media screen and (min-width: 80rem) {
+    
+}
 /* === from 50rem: a card in the middle of the page (6.4) === */
 
 /* === reduced motion (8.5) === */
