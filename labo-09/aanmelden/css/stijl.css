@@ -25,15 +25,83 @@
 
 /* === base: the phone. The panel fills the window (6.3), with a subtle gradient (8.7) === */
 
-
-@media screen and (max-width: 25rem) {
   .paneel{
     min-height: 100svh;
     padding: 2rem;
     background-image: repeating-linear-gradient(var(--paneel), var(--bovenaan));
     color: var(--inkt);
-  }   
+    font-family: var(--lettertype);
+  }  
+  .merk{
+    font-size: 2rem;
+    font-weight: bold;
+    padding-bottom: 1.2rem;
+  } 
+  .tabs{
+    display: flex;
+    gap:1rem;
+    color: var(--inkt);
+    font-weight: bold;
+    margin: 0px 0px 2rem;
+    padding: 0;
+  }
+  .tabs li:nth-child(1) a{
+    padding-bottom: 0.5rem;
+    border-bottom: solid 2px var(--accent);
+  }
+ .tabs li:nth-of-type(2) a {
+  color: var(--gedempt);
 }
+  .tabs  li{
+    list-style: none;
+  }
+  .tabs a{
+    color: var(--inkt);
+    text-decoration: none;
+    font-size: 1.3rem;
+    letter-spacing: 0.08rem;
+  }
+  form {
+  display: flex;
+  flex-direction: column;
+  gap:1.2rem;
+}
+.veld {
+  display: flex;
+  flex-direction: column;
+  gap: var(0.5rem);
+}
+.veld label{
+  font-size: 1 rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+.fout{
+  display: none;
+}
+.veld input{
+  padding: 0.8rem 1rem;
+  border-radius: 0.5rem;
+  border: solid 1px var(--lijn);
+  background-color: var(--veld);
+  color: var(--inkt);
+}
+.keuze{
+  display: flex;
+  flex-direction: row;
+  gap:0.5rem;
+
+}
+.keuze input{
+  height: 1.25rem;
+  width: 1.25rem;
+}
+.keuze label{
+  
+  vertical-align: middle;
+  height: auto;
+}
+
 /* === one focus ring for everything that can take focus (9.7) === */
 input[type="checkbox"] {
   accent-color: var(--accent);
@@ -44,6 +112,7 @@ input[type="checkbox"] {
   outline: 0.2rem solid var(--accent);
   outline-offset: 0.2rem;
 }
+
 /* === the tabs === */
 
 /* === the form: fields, labels, the checkbox === */
